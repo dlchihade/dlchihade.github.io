@@ -20,8 +20,12 @@ li { margin-bottom: 5px; }
 li li { margin-bottom: 0; }
 a { color: #0969da; text-decoration: none; }
 a:hover, a:focus { text-decoration: underline; }
+li.fig { display: flex; gap: 14px; align-items: center; margin: 0 0 10px -22px; }
+li.fig > a { flex: none; }
+li.fig img { display: block; border: 1px solid #d1d9e0; border-radius: 4px; }
+li.fig a:hover img, li.fig a:focus img { border-color: #0969da; }
 .photo { float: right; width: 293px; height: 220px; margin: 0 0 6px 16px; border-radius: 6px; }
-@media (max-width: 700px) { .photo { float: none; display: block; margin: 0 0 8px; } }
+@media (max-width: 700px) { li.fig { display: block; } li.fig img { margin-bottom: 4px; } .photo { float: none; display: block; margin: 0 0 8px; } }
 </style>
 </head>
 <body>
@@ -46,26 +50,27 @@ On this page: <a href="#research">Research</a>, <a href="#publications">Publicat
 <h3>Semantic network methods</h3>
 <p>I wrote my own TypeScript versions of seven semantic network estimation methods for a clinician-facing fluency application. For my dissertation analyses I applied and extended snafu-py, the library by Zemla and Austerweil (2018), on a personal fork.</p>
 <h2 id="publications">Publications</h2>
+<p>Click a figure to read about it.</p>
 <h3>Journal articles</h3>
 <ul>
-	<li><a href="https://doi.org/10.1080/13811118.2022.2066591">Predictors of emergency department use for suicidal behaviors among patients with substance-related disorders.</a><br>
+	<li class="fig"><a href="figures.html#emergency"><img src="fig_emergency.svg" alt="Diagram: predictors of emergency visits. Read about this figure." width="240" height="150"></a><div><a href="https://doi.org/10.1080/13811118.2022.2066591">Predictors of emergency department use for suicidal behaviors among patients with substance-related disorders.</a><br>
 		Fleury, M.-J., Grenier, G., Cao, Z., Huỳnh, C., &amp; <strong>Chihade, D.</strong><br>
-		<em>Archives of Suicide Research</em>, 27(2), 796 to 817. 2023.</li>
-	<li><a href="https://doi.org/10.1016/j.biopsycho.2014.03.003">Frontal alpha EEG asymmetry before and after behavioral activation treatment for depression.</a><br>
+		<em>Archives of Suicide Research</em>, 27(2), 796 to 817. 2023.</div></li>
+	<li class="fig"><a href="figures.html#asymmetry"><img src="fig_asymmetry.svg" alt="Diagram: left and right frontal alpha before and after treatment. Read about this figure." width="240" height="150"></a><div><a href="https://doi.org/10.1016/j.biopsycho.2014.03.003">Frontal alpha EEG asymmetry before and after behavioral activation treatment for depression.</a><br>
 		Gollan, J.K., Hoxha, D., <strong>Chihade, D.</strong>, Pflieger, M.E., Rosebrock, L., &amp; Cacioppo, J.T.<br>
-		<em>Biological Psychology</em>, 99, 198 to 208. 2014.</li>
+		<em>Biological Psychology</em>, 99, 198 to 208. 2014.</div></li>
 </ul>
 <h3>In preparation</h3>
 <ul>
-	<li>Narrative review of decision-making in Parkinson's disease through an exploration-exploitation framework.<br>
+	<li class="fig"><a href="figures.html#review"><img src="fig_review.svg" alt="Diagram: 3,081 records screened, 12 studies selected. Read about this figure." width="240" height="150"></a><div>Narrative review of decision-making in Parkinson's disease through an exploration-exploitation framework.<br>
 		<strong>Chihade, D.</strong>, Balyberdin, A., &amp; Gold, I.<br>
-		Manuscript in preparation, 2026.</li>
-	<li>Exploration-exploitation trade-off in Parkinson's disease: A semantic verbal fluency approach.<br>
+		Manuscript in preparation, 2026.</div></li>
+	<li class="fig"><a href="figures.html#fluency"><img src="fig_fluency.svg" alt="Diagram: an animal list split into exploring and exploiting. Read about this figure." width="240" height="150"></a><div>Exploration-exploitation trade-off in Parkinson's disease: A semantic verbal fluency approach.<br>
 		<strong>Chihade, D.</strong>, Balyberdin, A., Sharp, M., &amp; Gold, I.<br>
-		Manuscript in preparation, 2026.</li>
-	<li>Exploration-exploitation dilemma: Neurochemical and neurophysiological correlates of decision-making in Parkinson's disease.<br>
+		Manuscript in preparation, 2026.</div></li>
+	<li class="fig"><a href="figures.html#pathway"><img src="fig_pathway.svg" alt="Diagram: locus coeruleus, alpha power, and exploring or exploiting. Read about this figure." width="240" height="150"></a><div>Exploration-exploitation dilemma: Neurochemical and neurophysiological correlates of decision-making in Parkinson's disease.<br>
 		<strong>Chihade, D.</strong>, Balyberdin, A., Wiesman, A.I., Sharp, M., &amp; Gold, I.<br>
-		Manuscript in preparation, 2026.</li>
+		Manuscript in preparation, 2026.</div></li>
 </ul>
 <h3>Conference abstracts and other writing</h3>
 <ul>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Dietta L. Chihade" />
+<meta name="description" content="Figures from Dietta L. Chihade's papers and PhD thesis, explained." />
+<title>Figures explained | Dietta L. Chihade, PhD</title>
+<style>
+body { margin: 6px 8px; font: 18px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; color: #1f2328; background: #fff; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; }
+h2 { font-size: 24px; line-height: 1.25; margin: 18px 0 4px; }
+h3 { font-size: 18px; margin: 8px 0 2px; }
+p { margin: 0 0 8px; }
+ul { margin: 0 0 8px; padding-left: 22px; }
+ul ul { margin: 0; }
+li { margin-bottom: 5px; }
+li li { margin-bottom: 0; }
+a { color: #0969da; text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+li.fig { display: flex; gap: 14px; align-items: center; margin: 0 0 10px -22px; }
+li.fig > a { flex: none; }
+li.fig img { display: block; border: 1px solid #d1d9e0; border-radius: 4px; }
+li.fig a:hover img, li.fig a:focus img { border-color: #0969da; }
+.photo { float: right; width: 293px; height: 220px; margin: 0 0 6px 16px; border-radius: 6px; }
+@media (max-width: 700px) { li.fig { display: block; } li.fig img { margin-bottom: 4px; } .photo { float: none; display: block; margin: 0 0 8px; } }
+section img { display: block; max-width: 100%; height: auto; border: 1px solid #d1d9e0; border-radius: 4px; }
+section p { max-width: 900px; }
+</style>
+</head>
+<body>
+<h1>Figures explained</h1>
+<p><a href="index.html#publications">Back to publications</a><br>
+On this page: <a href="#emergency">Emergency department visits</a>, <a href="#asymmetry">Frontal alpha asymmetry</a>, <a href="#review">Study selection</a>, <a href="#fluency">Finding phases in a list of animals</a>, <a href="#pathway">The brain pathway I tested</a></p>
+<section>
+<h2 id="emergency">Emergency department visits</h2>
+<p><strong>Predictors of emergency department use for suicidal behaviors among patients with substance-related disorders</strong><br>
+<em>Archives of Suicide Research</em>, 2023. <a href="https://doi.org/10.1080/13811118.2022.2066591">Read the paper</a></p>
+<p><a href="fig_emergency.svg"><img src="fig_emergency.svg" alt="Three groups of predictors pointing to emergency visits" style="width: 480px"></a></p>
+<p>We used Quebec health records from 14,158 patients with substance-related disorders. The three boxes on the left are the kinds of information we had about each patient: clinical, sociodemographic and service use. We asked which of them predicted an emergency visit for suicidal thoughts or a suicide attempt, compared with a visit for any other reason.</p>
+<p>Clinical variables were the strongest predictors.</p>
+</section>
+<section>
+<h2 id="asymmetry">Frontal alpha asymmetry</h2>
+<p><strong>Frontal alpha EEG asymmetry before and after behavioral activation treatment for depression</strong><br>
+<em>Biological Psychology</em>, 2014. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4609576/">Read the full paper for free</a>, or see the <a href="https://doi.org/10.1016/j.biopsycho.2014.03.003">journal page</a></p>
+<p><a href="fig_asymmetry.svg"><img src="fig_asymmetry.svg" alt="Left and right frontal electrodes before and after treatment" style="width: 480px"></a></p>
+<p>Each circle is a head seen from above, with the nose at the top. L and R are electrodes over the left and right front of the brain. Alpha asymmetry is the difference in alpha power between the two sides.</p>
+<p>We recorded EEG in 37 people with depression and 35 healthy participants, before and after behavioral activation treatment. Before treatment, asymmetry was higher in the depressed group. It was not related to whether people recovered.</p>
+</section>
+<section>
+<h2 id="review">Study selection</h2>
+<p><strong>Narrative review of decision-making in Parkinson's disease through an exploration-exploitation framework</strong><br>
+Manuscript in preparation. Figure from my PhD thesis.</p>
+<p><a href="thesis_study_flow.svg"><img src="thesis_study_flow.svg" alt="Flow chart from 3,340 records identified to 12 studies included" style="width: 680px"></a></p>
+<p>This chart shows how I got from a database search to the 12 studies in the review. The June 2023 search found 3,340 records. After removing duplicates, 3,081 were screened by title and abstract, and 253 were about decision-making in Parkinson's disease.</p>
+<p>I chose eight of those, plus four from a separate search, because they could be read in terms of exploring and exploiting. The final 12 were picked on purpose for that question, so this is a narrative review.</p>
+</section>
+<section>
+<h2 id="fluency">Finding phases in a list of animals</h2>
+<p><strong>Exploration-exploitation trade-off in Parkinson's disease: A semantic verbal fluency approach</strong><br>
+Manuscript in preparation. Figures from my PhD thesis, updated for the manuscript.</p>
+<p><a href="thesis_framework.svg"><img src="thesis_framework.svg" alt="Analysis steps and a worked example with six animal words" style="width: 900px"></a></p>
+<p>People name as many animals as they can in 60 seconds. This figure follows one made-up list, dog, cat, lion, tiger, mouse, rat, through the analysis.</p>
+<p>Each word becomes a list of 300 numbers from a language model. Words with related meanings get similar numbers, so I can measure how close each word is to the one before it. The graph at the bottom plots that similarity. Points above the dashed line are exploitation: the person is staying with related animals. Points at or below it are exploration: the person has moved somewhere new. Here the move from tiger to mouse is the only exploration step.</p>
+<h3>The same idea with categories</h3>
+<p><a href="thesis_schema.svg"><img src="thesis_schema.svg" alt="Animals grouped by category, with solid arrows inside a category and dotted arrows between categories" style="width: 760px"></a></p>
+<p>The older way to score this task is by category. Solid arrows stay inside a category, such as farm animals. Dotted arrows mark a switch to a new one. My index uses similarity between words, so it does not need a fixed list of categories.</p>
+</section>
+<section>
+<h2 id="pathway">The brain pathway I tested</h2>
+<p><strong>Exploration-exploitation dilemma: Neurochemical and neurophysiological correlates of decision-making in Parkinson's disease</strong><br>
+Manuscript in preparation. Diagram of the model in my PhD thesis.</p>
+<p><a href="fig_pathway.svg"><img src="fig_pathway.svg" alt="Locus coeruleus to alpha power to exploring or exploiting" style="width: 480px"></a></p>
+<p>The locus coeruleus is a small area in the brainstem that is damaged early in Parkinson's disease. I tested whether its condition, measured with neuromelanin MRI, relates to how people explore and exploit in the animal task.</p>
+<p>The dashed arrows are the indirect route, through alpha power in the cortex, measured with MEG. The solid arrow is the direct route. The indirect effect was null: I did not find evidence that alpha power carries the relationship.</p>
+<p>The MRI and MEG measures were produced by collaborators.</p>
+</section>
+<p><a href="index.html#publications">Back to publications</a></p>
+</body>
+</html>
